@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm TeVaughn Shaw</h1>
-<h3 align="center">I have a passion for data science & computer vision</h3>
+<h3 align="center">I have a passion for all things data </h3>
 <img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif">
 
 <!-- <p align="left"><img src="https://komarev.com/ghpvc/?username=tevaughnshaw&label=Profile%20views&color=0e75b6&style=flat" alt="tevaughnshaw" /></p> -->
 
 - 😄 Pronouns: **He/Him/His**
-- 🌱 I'm currently learning **Computational Neuroscience**
+- 🌱 I'm currently learning **how to survive the real world**
 - 📫 How to reach me **[tevaughn.shaw1@gmail.com](mailto:tevaughn.shaw1@gmail.com)**
 - ⚡ Fun fact **I love anime!**
 
